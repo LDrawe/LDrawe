@@ -1,81 +1,78 @@
 <div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&height=220&section=header&text=Welcome%20to%20my%20GitHub&fontSize=50&animation=fadeIn&fontAlignY=38&desc=Full%20Stack%20Developer%20%E2%80%A2%20QA%20Automation%20%E2%80%A2%20Linux%20Enthusiast&descAlignY=60&descAlign=50&descSize=20" alt="Header Banner" />
+  <img src="./assets/profile/banner.svg" alt="Eduardo Portilho — Software Engineer" width="100%" />
 </div>
 
+<br/>
+
 <div align="center">
-  <a href="https://github.com/LDrawe">
-    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&pause=1000&color=38BDF8&center=true&vCenter=true&width=600&lines=Building+robust+web+applications;Ensuring+quality+with+automated+tests;Exploring+Linux+internals+%26+system+design;Contributing+to+Open-Source" alt="Typing SVG" />
+  <a href="https://www.linkedin.com/in/eduardo-de-mello-portilho">
+    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
+  </a>
+  <a href="mailto:eduardomportilho@gmail.com">
+    <img src="https://img.shields.io/badge/Email-1E293B?style=for-the-badge&logo=gmail&logoColor=38BDF8" alt="Email" />
+  </a>
+  <a href="https://ldrawe.github.io/devwonders">
+    <img src="https://img.shields.io/badge/DevWonders-0F172A?style=for-the-badge&logo=mdnwebdocs&logoColor=38BDF8" alt="DevWonders" />
   </a>
 </div>
 
 <br/>
 
-### 👨‍💻 About Me & Experience
+### About Me
 
-Software Engineer specializing in **Web Development**, **QA Automation**, and **System Architecture**. Experienced in delivering scalable solutions, maintaining high-quality testing environments, and exploring low-level **Linux** internals. Active open-source contributor and technical writer at **DevWonders**.
+Software Engineer (B.Sc. in Computer Science, UFES) building enterprise web applications, full-stack platforms, and automated testing pipelines. Focused on clean architecture, maintainable frontend systems, production monitoring, and Linux internals.
 
-- 🔭 Currently building robust web applications as an **Angular Developer**.
-- 🛡️ Previously served as a **QA Engineer**, focusing on:
-  - Architecting Automated Testing pipelines (Cypress, Playwright).
-  - Requirement validation & managing client communication (US-based clients).
-- 🐧 Continuously researching **System Design**, **Architecture**, and low-level software.
+- **Currently:** Angular Developer at **Itix | Seguros Unimed**, building transactional flows, A/B experimentation modules, accessible component libraries, and Datadog production monitoring for a platform serving 6M+ clients.
+- **Previously:** Quality Assurance Analyst at **Itix** (Playwright, Cypress, Jest, JMeter, Azure DevOps CI/CD) and Tech Lead at **Click Jr** (React, React Native, Node.js, PostgreSQL).
+- **Interests:** System design, low-level Linux tooling, web standards, and developer productivity.
 
-### 🚀 Featured Projects & Open Source
+---
 
-- ⚡ **Intel Turbo Boost Fix for Linux**: Utility to restore Intel Turbo Boost on systems where it is disabled by firmware through MSR manipulation.
-- 🌍 **Open Source Contributions**: Contributor to `auto-cpufreq` and `Viva New Vegas`.
+### Featured Projects & Open Source
 
-<br/>
+| Project                                                                | Stack                                              | Highlights                                                                                                                                                                                      |
+| :--------------------------------------------------------------------- | :------------------------------------------------- | :---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| **[Molda 3D Studio](https://molda3dstudio.com.br/)**                   | React 19, Vite, Node.js, Express, SQL              | Production 3D & Augmented Reality web platform with interactive model inspection and authenticated admin dashboard.                                                                             |
+| **[Jiraiya](https://github.com/LDrawe/jiraiya)**                       | React 19, TypeScript, Vite, File System Access API | Local-first engineering workspace & Kanban with non-destructive AST parsing and optimistic concurrency for human + AI agent collaboration.                                                      |
+| **[Porsh](https://github.com/LDrawe/porsh)**                           | TypeScript, Node.js, GitHub Actions                | Interactive Unix-like shell & in-memory Virtual File System with inode tree, Path Traversal isolation, and atomic persistence (67 tests, 98.78% coverage).                                      |
+| **[Intel Turbo Unlock](https://github.com/LDrawe/intel-turbo-unlock)** | Shell, Linux Kernel, Python                        | Low-level Intel x64 MSR automation bypassing firmware locks; upstream CPUFreq frequency-detection fix merged in [`auto-cpufreq` PR #866](https://github.com/AdnanHodzic/auto-cpufreq/pull/866). |
+| **[DevWonders](https://ldrawe.github.io/devwonders)**                  | HTML5, Modern CSS, ES Modules                      | Zero-dependency interactive knowledge base focused on native Web APIs.                                                                                                                          |
 
-<h3>🛠️ Tech Stack & Tools</h3>
+---
+
+### Tech Stack & Tools
 
 <p>
-  <br/>
-  <b>Languages</b><br>
-  <img src="./assets/skills/html.svg" alt="HTML" height="45" style="margin: 5px;"/>
-  <img src="./assets/skills/css.svg" alt="CSS" height="45" style="margin: 5px;"/>
-  <img src="./assets/skills/javascript.svg" alt="JavaScript" height="45" style="margin: 5px;"/>
-  <img src="./assets/skills/typescript.svg" alt="Typescript" height="45" style="margin: 5px;" />
-  <img src="./assets/skills/c.svg" alt="C" height="45" style="margin: 5px;"/>
-  <img src="./assets/skills/python.svg" alt="Python" height="45" style="margin: 5px;" />
-  <img src="./assets/skills/java.svg" alt="Java" height="45" style="margin: 5px;"/>
+  <b>Languages</b><br/><br/>
+  <img src="https://skillicons.dev/icons?i=ts,js,html&theme=dark" alt="TS, JS, HTML" height="48" />
+  <img src="./assets/skills/css-new.svg" alt="CSS" height="48" />
+  <img src="https://skillicons.dev/icons?i=py,c,java,bash&theme=dark" alt="Python, C, Java, Bash" height="48" />
 </p>
 
 <p>
-  <br/>
-  <b>Libraries & Frameworks</b><br>
-  <img src="./assets/skills/angular.svg" alt="Angular" height="45" style="margin: 5px;"/>
-  <img src="./assets/skills/nextjs.svg" alt="NextJS" height="45" style="margin: 5px;"/>
-  <img src="./assets/skills/expo.svg" alt="Expo" height="45" style="margin: 5px;"/>
-  <img src="./assets/skills/react.svg" alt="React" height="45" style="margin: 5px;"/>
-  <img src="./assets/skills/react-native.svg" alt="React Native" height="45" style="margin: 5px;"/>
-  <img src="./assets/skills/electron.svg" alt="Electron" height="45" style="margin: 5px;"/>
-  <img src="./assets/skills/spring-boot.svg" alt="Spring Boot" height="45" style="margin: 5px;"/>
-  <img src="./assets/skills/tailwind.svg" alt="Tailwind" height="45" style="margin: 5px;"/>
-  <img src="./assets/skills/jest.svg" alt="Jest" height="45" style="margin: 5px;"/>
-  <img src="./assets/skills/cypress.svg" alt="Cypress" height="45" style="margin: 5px;"/>
-  <img src="./assets/skills/playwright.svg" alt="Playwright" height="45" style="margin: 5px;"/>
+  <b>Frontend &amp; Mobile</b><br/><br/>
+  <img src="https://skillicons.dev/icons?i=angular,react,nextjs,tailwind,sass,bootstrap,vite&theme=dark" alt="Frontend and Mobile" height="48" />
 </p>
 
 <p>
-  <br/>
-  <b>Tools & Infrastructure</b><br>
-  <img src="./assets/skills/linux.svg" alt="Linux" height="45" style="margin: 5px;"/>
-  <img src="./assets/skills/nodejs.svg" alt="NodeJS" height="45" style="margin: 5px;"/>
-  <img src="./assets/skills/bash.svg" alt="Bash" height="45" style="margin: 5px;"/>
-  <img src="./assets/skills/figma.svg" alt="Figma" height="45" style="margin: 5px;"/>
-  <img src="./assets/skills/docker.svg" alt="Docker" height="45" style="margin: 5px;"/>
-  <img src="./assets/skills/postgresql.svg" alt="PostgreSQL" height="45" style="margin: 5px;"/>
-  <img src="./assets/skills/firebase.svg" alt="Firebase" height="45" style="margin: 5px;"/>
-  <img src="./assets/skills/mongo.svg" alt="MongoDB" height="45" style="margin: 5px;"/>
+  <b>Backend, Data &amp; QA</b><br/><br/>
+  <img src="https://skillicons.dev/icons?i=nodejs,express,postgres,prisma,jest,postman&theme=dark" alt="Backend, Data and QA" height="48" />
+  <img src="./assets/skills/playwright.svg" alt="Playwright" height="48" />
+  <img src="./assets/skills/cypress.svg" alt="Cypress" height="48" />
 </p>
 
-<br/>
+<p>
+  <b>DevOps, Cloud &amp; Tools</b><br/><br/>
+  <img src="https://skillicons.dev/icons?i=linux,docker,git,githubactions,azure,bitbucket,firebase,figma&theme=dark" alt="DevOps, Cloud and Tools" height="48" />
+</p>
 
-<h3>📊 GitHub Stats</h3>
+---
+
+### GitHub Stats
 
 <div>
-  <img src="./assets/profile/stats.svg" alt="Stats" height="160" />
-  <img src="./assets/profile/top-langs.svg" alt="Top languages" height="160" />
-  <img src="./assets/profile/trophies.svg" alt="Trophies" />
+  <img src="./assets/profile/stats.svg" alt="GitHub Stats" height="160" />
+  <img src="./assets/profile/top-langs.svg" alt="Top Languages" height="160" />
+  <br/>
+  <img src="./assets/profile/trophies.svg" alt="GitHub Trophies" />
 </div>
